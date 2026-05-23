@@ -1,0 +1,131 @@
+site_name: Guia de aprendizaje de estadística UAX
+site_description: Una guía completa para aprender estadística en la Universidad Alfonso X el Sabio.
+site_url: https://raul-drupal-dev.github.io/uax_estadistica_II/
+extra_css:
+  - ./assets/stylesheets/extra.css
+theme:
+  name: material
+  logo: ./assets/img/theme/raul.png
+  favicon: ./assets/img/theme/raul.png
+  palette:
+    # Palette toggle for light mode
+    - scheme: default
+      accent: deep purple
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+    # Palette toggle for dark mode
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - toc.follow
+    - content.tabs.link
+    - search.share
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.code.select
+    - content.code.annotate
+
+plugins:
+  - search
+  - mkdocs-pdf
+  - mermaid2
+  - mkdocs_quiz:
+      shuffle_questions: true
+      shuffle_answers: true
+      show_results: true
+      per_question_feedback: true
+      quiz_prefix: "Quiz: "
+      results_prefix: "Resultados"
+      question_prefix: "Pregunta "
+      correct_prefix: "Correcto"
+      incorrect_prefix: "Incorrecto"
+      score_prefix: "Puntuación"
+      max_score_prefix: "Puntuación máxima"
+      feedback_correct: "¡Respuesta correcta!"
+      feedback_incorrect: "Respuesta incorrecta."
+      auto_submit: true
+      auto_number: true
+      language: "es"
+
+markdown_extensions:
+  - pymdownx.details
+  - pymdownx.arithmatex:
+      generic: true
+  - attr_list
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - admonition
+
+extra_javascript:
+  # MathJax v3 para renderizar LaTeX ($...$, $$...$$) en el sitio generado.
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  # Chart.js para gráficos interactivos
+  - https://cdn.jsdelivr.net/npm/chart.js
+  # Mermaid para diagramas (flujos, árboles, etc.)
+  #- https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js
+
+copyright: Copyright &copy; 2025 Creado por Raul Jimenez Morales.
+
+nav:
+  - Inicio:
+      - Guía general: index.md
+      - Unidades:
+          - UD1 - ANOVA: ud1/index.md
+          - UD2 - De ANOVA a DOE: ud2/index.md
+          - UD3 - Regresion lineal simple: ud3/index.md
+      - Exámenes:
+          - Índice: examenes/index.md
+          - Simulacro EST II: examenes/simulacro-examen-est-ii.md
+          - Examen LDB - Prueba: examenes/examen-LDB.md
+          - Examen SMOWL - Prueba: examenes/examen-SMOWL-convertido.md
+          - Ejercicio Ventas — Regresión: examenes/ejercicio-ventas-solution.md
+  - UD1 - ANOVA:
+      - Indice rapido: ud1/index.md
+      - Plan de ruta: ud1/00-plan-ruta-ud1.md
+      - ANOVA 1 factor - fundamentos: ud1/01-anova-1-factor-fundamentos.md
+      - Contrastes post-hoc: ud1/02-contrastes-post-hoc.md
+      - ANOVA 2 factores - fundamentos: ud1/03-anova-2-factores-fundamentos.md
+      - ANOVA 2 factores - residuos y diagnostico: ud1/04-anova-2-factores-residuos.md
+      - Ejercicios guia UD1: ud1/05-ejercicios-guia-ud1.md
+      - Resumen consolidado UD1: ud1/resumen.md
+      - Examen UD1 - Comprension conceptual: ud1/examen-ud1-verdadero-falso.md
+  - UD2 - De ANOVA a DOE:
+      - Indice rapido: ud2/index.md
+      - Repaso ANOVA y conexion con DOE: ud2/01-repaso-anova-puente-doe.md
+      - Fundamentos de DOE: ud2/02-fundamentos-doe.md
+      - DCA - Diseno completamente aleatorizado: ud2/03-diseno-completamente-aleatorizado-dca.md
+      - DBA - Diseno en bloques aleatorizados: ud2/04-diseno-bloques-aleatorizados-dba.md
+      - Diseno factorial 2^k y superficie de respuesta: ud2/05-factorial-2k-superficie-respuesta.md
+      - Ejercicios guia UD2: ud2/06-ejercicios-guia-ud2.md
+      - Resumen consolidado UD2: ud2/resumen.md
+      - Examen UD2 - Comprension conceptual: ud2/examen-ud2-verdadero-falso.md
+  - UD3 - Regresion lineal simple:
+      - Indice rapido: ud3/index.md
+      - De ANOVA a regresion lineal: ud3/01-de-anova-a-regresion-lineal.md
+      - Recta de minimos cuadrados y residuos: ud3/02-recta-minimos-cuadrados-y-residuos.md
+      - Distincion algoritmo vs modelo MRLS: ud3/03-distincion-algoritmo-vs-modelo-mrls.md
+      - Sumas de cuadrados, R2 y ANOVA en regresion: ud3/04-sumas-cuadrados-r2-anova-regresion.md
+      - Ejercicios guia UD3: ud3/05-ejercicios-guia-ud3.md
+      - Resumen consolidado UD3: ud3/resumen.md
+      - Examen UD3 - Comprension conceptual: ud3/examen-ud3-verdadero-falso.md
