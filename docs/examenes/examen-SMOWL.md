@@ -245,7 +245,7 @@ Pregunta 14
 Sin responder aún
 Marcar pregunta
 Enunciado de la pregunta
-En un diseño factorial 2^k, el número total de tratamientos distintos cuando k=3 factores es:
+En un diseño factorial $2^k$, el número total de tratamientos distintos cuando k=3 factores es:
 Pregunta 14Respuesta
 
 a.
@@ -264,7 +264,7 @@ Pregunta 15
 Sin responder aún
 Marcar pregunta
 Enunciado de la pregunta
-En la notación de un diseño 2^3, los efectos de interacción de orden superior como ABC representan:
+En la notación de un diseño $2^3$, los efectos de interacción de orden superior como ABC representan:
 Pregunta 15Respuesta
 
 a.
@@ -283,7 +283,7 @@ Pregunta 16
 Sin responder aún
 Marcar pregunta
 Enunciado de la pregunta
-En un diseño 2^k completo con una réplica, ¿por qué no es posible estimar el error experimental?
+En un diseño $2^k$ completo con una réplica, ¿por qué no es posible estimar el error experimental?
 Pregunta 16Respuesta
 
 a.
@@ -321,7 +321,7 @@ Pregunta 18
 Sin responder aún
 Marcar pregunta
 Enunciado de la pregunta
-En un diseño factorial 2^3, el contraste para estimar el efecto principal del factor A se construye:
+En un diseño factorial $2^3$, el contraste para estimar el efecto principal del factor A se construye:
 Pregunta 18Respuesta
 
 a.
@@ -340,7 +340,7 @@ Pregunta 19
 Sin responder aún
 Marcar pregunta
 Enunciado de la pregunta
-Un diseño 2^(k−p) fraccionado se utiliza principalmente cuando:
+Un diseño $2^{(k-p)}$ fraccionado se utiliza principalmente cuando:
 Pregunta 19Respuesta
 
 a.
@@ -895,10 +895,6 @@ Marcar pregunta
 Enunciado de la pregunta
 ¿Qué función se usa en R para representar gráficamente una serie temporal de forma básica?
 
-
-
-
-
 Pregunta 48Respuesta
 
 a.
@@ -950,4 +946,3 @@ Son indistinguibles de las de un paseo aleatorio (random walk).
 
 d.
 Divergen hacia infinito, ya que el coeficiente es próximo a 1.
-

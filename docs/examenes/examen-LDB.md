@@ -538,7 +538,7 @@ Explicación: Un VIF alto indica que la varianza del coeficiente está muy infla
 
 ## Soluciones desarrolladas
 
-???- details "Solución pregunta 1 — Factorial 2^k"
+???- details "Solución pregunta 1 — Factorial $2^k$"
 
     **Respuesta correcta: b.**
 

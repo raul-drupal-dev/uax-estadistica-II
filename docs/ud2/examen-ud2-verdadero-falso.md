@@ -301,7 +301,7 @@ Explicacion: Mas replicas mejoran precision y estabilidad de la inferencia.
 ## Soluciones desarrolladas
 
 ???- details "Solucion pregunta 1 - Aleatorizacion"
- 
+
     **Respuesta correcta: Verdadero.**
 
     La aleatorizacion distribuye de forma no sistematica factores no controlados entre tratamientos y evita sesgos de asignacion. No elimina todo el ruido, pero mejora validez interna.
@@ -336,13 +336,13 @@ Explicacion: Mas replicas mejoran precision y estabilidad de la inferencia.
 
     Si datasets difieren en dificultad, bloquear por dataset evita atribuir al tratamiento una variabilidad que realmente viene del contexto.
 
-???- details "Solucion pregunta 7 - Alcance de 2^k"
+???- details "Solucion pregunta 7 - Alcance de $2^k$"
 
     **Respuesta correcta: Verdadero.**
 
     El principal valor de un factorial completo es estimar simultaneamente efectos principales e interacciones.
 
-???- details "Solucion pregunta 8 - Corridas en 2^3"
+???- details "Solucion pregunta 8 - Corridas en $2^3$"
 
     **Respuesta correcta: Falso.**
 

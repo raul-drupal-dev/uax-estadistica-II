@@ -19,7 +19,7 @@ Objetivo: practicar exactamente los tipos de ejercicios trabajados en clase (PDF
 2. DBA con optimizadores y dataset como bloque.
 3. Elegir DCA o DBA en un caso de IA.
 4. Plantear hipotesis y modelo en repaso ANOVA + DOE.
-5. Construir matriz basica de un diseno factorial 2^3.
+5. Construir matriz basica de un diseno factorial $2^3$.
 6. Interpretar una superficie de respuesta.
 
 ???+ example "Ejercicio 1 - DCA: algoritmos de clasificacion"
@@ -120,9 +120,8 @@ Objetivo: practicar exactamente los tipos de ejercicios trabajados en clase (PDF
 
     </details>
 
-???+ example "Ejercicio 5 - Factorial 2^3"
+???+ example "Ejercicio 5 - Factorial $2^3$"
 
-    
     Considera factores binarios:
 
     - A: Optimizador (SGD/Adam)

@@ -13,7 +13,6 @@ prerequisitos: ["ud2-repaso-anova-puente-doe", "ud2-fundamentos-doe"]
 
 Objetivo: repasar en una sola lectura el paso de ANOVA clasico a diseno de experimentos (DOE), con foco en DCA, DBA y extension factorial.
 
-
 ## 1. 🔁 Repaso ANOVA para UD2
 
 ANOVA de 1 factor:
@@ -106,7 +105,7 @@ Ejemplo de clase (optimizadores por dataset):
 - El bloque explica mucha variabilidad (SS bloque alta).
 - Adam resulta mejor bajo el control de bloqueo.
 
-## 5. ⚙️ Factorial 2^k y superficie de respuesta
+## 5. ⚙️ Factorial $2^k$ y superficie de respuesta
 
 Diseno factorial completo:
 
@@ -133,7 +132,7 @@ $$
 - DCA: simple y util con homogeneidad.
 - DBA: clave cuando hay variabilidad externa conocida.
 - Bloquear bien mejora precision; bloquear mal puede penalizar.
-- En optimizacion real, interacciones importan: por eso aparece el enfoque factorial 2^k.
+- En optimizacion real, interacciones importan: por eso aparece el enfoque factorial $2^k$.
 
 ## 🔗 Navegacion de la unidad
 
@@ -142,6 +141,6 @@ $$
 - [Fundamentos de DOE](02-fundamentos-doe.md)
 - [DCA](03-diseno-completamente-aleatorizado-dca.md)
 - [DBA](04-diseno-bloques-aleatorizados-dba.md)
-- [Factorial 2^k y superficie de respuesta](05-factorial-2k-superficie-respuesta.md)
+- [Factorial $2^k$ y superficie de respuesta](05-factorial-2k-superficie-respuesta.md)
 - [Ejercicios guia UD2](06-ejercicios-guia-ud2.md)
 - [Examen UD2 - Verdadero/Falso](examen-ud2-verdadero-falso.md)

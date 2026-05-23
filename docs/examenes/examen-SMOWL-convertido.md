@@ -157,18 +157,18 @@ Explicación: df_error = (b−1)(t−1) en DBA.
 </quiz>
 
 <quiz>
-En un diseño factorial 2^k, el número total de tratamientos distintos cuando k=3 factores es:
+En un diseño factorial $2^k$, el número total de tratamientos distintos cuando k=3 factores es:
 
 - [ ] 12
 - [ ] 9
 - [ ] 6
 - [x] 8
 
-Explicación: 2^3 = 8 tratamientos.
+Explicación: $2^3 = 8$ tratamientos.
 </quiz>
 
 <quiz>
-En la notación de un diseño 2^3, los efectos de interacción de orden superior como ABC representan:
+En la notación de un diseño $2^3$, los efectos de interacción de orden superior como ABC representan:
 
 - [ ] El efecto principal promedio de los tres factores combinados.
 - [ ] La variación explicada por el bloque en el que se aplican los factores.
@@ -179,7 +179,7 @@ Explicación: ABC = interacción triple.
 </quiz>
 
 <quiz>
-En un diseño 2^k completo con una réplica, ¿por qué no es posible estimar el error experimental?
+En un diseño $2^k$ completo con una réplica, ¿por qué no es posible estimar el error experimental?
 
 - [ ] Porque los factores están confundidos con los bloques.
 - [ ] Porque el número de observaciones es insuficiente para calcular varianzas.
@@ -201,7 +201,7 @@ Explicación: Mide el beneficio en tamaño muestral del bloqueo.
 </quiz>
 
 <quiz>
-En un diseño factorial 2^3, el contraste para estimar el efecto principal del factor A se construye:
+En un diseño factorial $2^3$, el contraste para estimar el efecto principal del factor A se construye:
 
 - [ ] Dividiendo la suma de cuadrados de A entre los grados de libertad del error.
 - [x] Restando el promedio de las observaciones con A en nivel bajo del promedio con A en nivel alto.
@@ -212,7 +212,7 @@ Explicación: Efecto A = promedio(A=alto) − promedio(A=bajo).
 </quiz>
 
 <quiz>
-Un diseño 2^(k−p) fraccionado se utiliza principalmente cuando:
+Un diseño $2^{(k-p)}$ fraccionado se utiliza principalmente cuando:
 
 - [ ] El número de réplicas por tratamiento es mayor que k.
 - [x] La interacción entre factores es despreciable a priori.
@@ -653,9 +653,9 @@ Explicación: Para |φ|<1 las previsiones convergen a la media; φ=0.95 produce 
 
 ---
 
-???- details "Solución pregunta 14 — 2^3 tratamientos"
+???- details "Solución pregunta 14 — $2^3$ tratamientos"
 
-    2^3 = 8 tratamientos posibles en un factorial con 3 factores binarios.
+    $2^3 = 8$ tratamientos posibles en un factorial con 3 factores binarios.
 
 ---
 
@@ -685,7 +685,7 @@ Explicación: Para |φ|<1 las previsiones convergen a la media; φ=0.95 produce 
 
 ???- details "Solución pregunta 19 — Diseño fraccionado"
 
-    Se usa cuando k grande y coste de realizar 2^k corridas es prohibitivo; asume que interacciones altas son despreciables.
+    Se usa cuando k grande y coste de realizar $2^k$ corridas es prohibitivo; asume que interacciones altas son despreciables.
 
 ---
 
